@@ -1,0 +1,20 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:Georgia,serif;color:#333;background:#fbf8f4;line-height:1.6}
+.hero{text-align:center;padding:4rem 1rem;background:#e9dccd}
+.kicker{text-transform:uppercase;letter-spacing:.2em;margin:0}
+h1{font-size:clamp(2rem,8vw,3.5rem);margin:.3em 0}
+.countdown{display:flex;justify-content:center;gap:1rem;margin-top:1.5rem}
+.countdown div{background:#fff;border-radius:8px;padding:.7rem 1rem;min-width:4.5rem}
+.countdown span{display:block;font-size:2rem}
+.countdown small{text-transform:uppercase;font-size:.7rem}
+nav{display:flex;justify-content:center;gap:1.5rem;padding:1rem;background:#fff;position:sticky;top:0;flex-wrap:wrap}
+nav a{color:#7a5c3e;text-decoration:none}
+main{max-width:640px;margin:0 auto;padding:1rem}
+section{padding:1.5rem 0;border-bottom:1px solid #e0d6ca}
+h2{color:#7a5c3e}
+.timeline{list-style:none;padding:0}
+.timeline li{padding:.3rem 0}
+.timeline time{display:inline-block;width:4rem;font-weight:bold}
+.button{display:inline-block;background:#7a5c3e;color:#fff;padding:.4rem 1rem;border-radius:6px;text-decoration:none}
+#forms li{margin:.6rem 0}
+footer{text-align:center;padding:2rem;color:#7a5c3e}
